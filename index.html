@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Markdown Previewer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/marked/4.3.0/marked.min.js"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="frame">
+  <header>
+    <div class="title-block">
+      <h1>Markdown <span class="mark">Previewer</span></h1>
+    </div>
+    <div class="eyebrow"><span class="dot"></span> live</div>
+  </header>
+
+  <div class="tabs">
+    <button id="tab-editor" class="active">Mentah</button>
+    <button id="tab-preview">Hasil</button>
+  </div>
+
+  <div class="panes">
+    <div class="pane show" id="pane-editor">
+      <div class="pane-head"><span>Mentah</span><span>.md</span></div>
+      <textarea id="editor" spellcheck="false"></textarea>
+    </div>
+    <div class="pane" id="pane-preview">
+      <div class="pane-head"><span>Hasil</span><span>html</span></div>
+      <div id="preview"></div>
+    </div>
+  </div>
+
+  <footer>diketik di kiri &middot; dirender di kanan &middot; ditenagai oleh marked.js</footer>
+</div>
+
+<script src="script.js"></script>
+<script src="https://cdn.freecodecamp.org/testable-projects-fcc/v1/bundle.js"></script>
+</body>
+</html>
